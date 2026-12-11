@@ -1,0 +1,3 @@
+id	key	payload
+-5	VALID_KEY	bad-negative-id
+bad_col_only
