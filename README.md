@@ -49,7 +49,7 @@ python3 scripts/generate_charts.py
 ```
 
 ## Deliverables
-- **College Project Report**: [docs/pdf/college_project_report.pdf](docs/pdf/college_project_report.pdf)
+- **College Project Report**: [docs/pdf/document.pdf](docs/pdf/document.pdf)
 - **Algorithm Design Document**: [docs/pdf/algorithm_design.pdf](docs/pdf/algorithm_design.pdf)
 - **Analytical Report**: [docs/pdf/analytical_report.pdf](docs/pdf/analytical_report.pdf)
 - **4-Slide Presentation**: [docs/pdf/presentation_slides.pdf](docs/pdf/presentation_slides.pdf)
