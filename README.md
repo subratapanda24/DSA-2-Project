@@ -1,8 +1,4 @@
-# Sorting with Expensive Comparisons (DSA-2 Case Study No. 140)
-
-> **School of Future Tech — ITM Skills University**  
-> **Subject:** Data Structures & Algorithms – II (DSA-2) | **Semester:** III | **Academic Year:** 2025–2029  
-> **Author:** Subrata Bhaktipad Panda (`150096725110`)
+# Sorting with Expensive Comparisons 
 
 An empirical, instrumented Java study comparing **Merge Sort**, **Quicksort** (deterministic median-of-three), **Heap Sort**, **Insertion Sort** (baseline), and **Natural Merge Sort** (adaptive run-aware alternative with binary insertion) on records with long string keys where comparisons dominate execution cost.
 
